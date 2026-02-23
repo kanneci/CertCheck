@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  certcheck:
+    build: .
+    container_name: certcheck
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./config:/app/config
+    environment:
+      - CHECK_INTERVAL=3600
+      - TZ=UTC
+    restart: unless-stopped
+    networks:
+      - certcheck-net
+
+networks:
+  certcheck-net:
+    driver: bridge
