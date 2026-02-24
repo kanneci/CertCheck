@@ -684,9 +684,9 @@ For issues and questions, please refer to the project repository.
 
 ## Author
 
-**CertCheck** - Linux Security Scanner v1.0.0
+**CertCheck** - https://github.com/kanneci/CertCheck v1.0.0
 
-- **Developer**: Kanneci <kanneci@audit.local>
+- **Developer**: Kanneci Kerem <kanneci@gmail.com>
 - **GitHub**: https://github.com/kanneci/certcheck
 - **License**: MIT License
 
